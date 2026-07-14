@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Detox</string>
+    <string name="accessibility_service_description">O serviço de monitoramento do Detox detecta quando você abre aplicativos restritos e exibe uma tela de reflexão para ajudar no seu detox digital.</string>
+    <string name="notification_channel_id">detox_monitor</string>
+    <string name="notification_channel_name">Detox Monitor</string>
+    <string name="notification_title">Detox Ativo</string>
+    <string name="notification_text">Monitorando uso de aplicativos...</string>
+</resources>
